@@ -11,12 +11,12 @@ This repository contains complete implementations, execution outputs, and visual
 
 | Program | Experiment & Key Concepts | Notebook File | Output & Plot Artifacts |
 | :--- | :--- | :--- | :--- |
-| **Program 1** | Batch, Stochastic & Mini-Batch GD; Momentum & Adaptive Optimizers; LR Scheduling; Dropout, L2, Data Augmentation & Early Stopping; Plain vs. Residual MLPs on Fashion-MNIST | `Lab_Program_1.ipynb` | `program1_output.png`, `Program1_out.png` |
-| **Program 2** | Hugging Face Hub, Dataset Loading & Model Cards; NumPy 2D Convolution & Max-Pooling (Kernel, Stride, Padding); Basic CNN on CIFAR-10 | `Lab_Program_2.ipynb` | `Program2_out.png` |
-| **Program 3** | Plain vs. Residual CNNs with BatchNorm & Data Augmentation; Transfer Learning with Pretrained MobileNetV2 (Frozen vs. Fine-Tuned); Feature Maps & Grad-CAM | `Lab_Program_3.ipynb` | `program3_output.png`, `Program3_out.png` |
-| **Program 4** | Multi-Kernel 1D CNN vs. Mean-Pooled Baseline on AG News; Character–Word Feature Fusion Extension & Spelling-Error Robustness Ablation | `Lab_Program_4.ipynb` | `Program4_out.png` |
-| **Program 5** | Basic RNN & Backpropagation Through Time (BPTT) in NumPy; Numerical Gradient Verification; Hidden-State Evolution & Spoken Digit (MFCC) Classification | `Lab_Program_5.ipynb` | `program5_output.png`, `Program5_out.png` |
-| **Program 6** | SimpleRNN vs. LSTM vs. GRU on Synthetic Long-Range Memory Task; Vanishing/Exploding Gradients & Gradient Clipping; Stacked Bi-GRU Sentiment Classifier with Padding Masks | `Lab_Program_6.ipynb` | `Program6_out.png` |
+| **Program 1** | Batch, Stochastic & Mini-Batch GD; Momentum & Adaptive Optimizers; LR Scheduling; Dropout, L2, Data Augmentation & Early Stopping; Plain vs. Residual MLPs on Fashion-MNIST | `Lab_Program_1.ipynb` | `p1o1.png`, `p1o2.png` |
+| **Program 2** | Hugging Face Hub, Dataset Loading & Model Cards; NumPy 2D Convolution & Max-Pooling (Kernel, Stride, Padding); Basic CNN on CIFAR-10 | `Lab_Program_2.ipynb` | `p2o1.png` |
+| **Program 3** | Plain vs. Residual CNNs with BatchNorm & Data Augmentation; Transfer Learning with Pretrained MobileNetV2 (Frozen vs. Fine-Tuned); Feature Maps & Grad-CAM | `Lab_Program_3.ipynb` | `p3o1.png`, `p3o2.png` |
+| **Program 4** | Multi-Kernel 1D CNN vs. Mean-Pooled Baseline on AG News; Character–Word Feature Fusion Extension & Spelling-Error Robustness Ablation | `Lab_Program_4.ipynb` | `p4o1.png` |
+| **Program 5** | Basic RNN & Backpropagation Through Time (BPTT) in NumPy; Numerical Gradient Verification; Hidden-State Evolution & Spoken Digit (MFCC) Classification | `Lab_Program_5.ipynb` | `p5o1.png` |
+| **Program 6** | SimpleRNN vs. LSTM vs. GRU on Synthetic Long-Range Memory Task; Vanishing/Exploding Gradients & Gradient Clipping; Stacked Bi-GRU Sentiment Classifier with Padding Masks | `Lab_Program_6.ipynb` | `p601.png` |
 
 ---
 
